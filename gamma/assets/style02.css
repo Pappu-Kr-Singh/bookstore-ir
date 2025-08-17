@@ -1,0 +1,93 @@
+body {
+  font-family: Verdana, Geneva, Arial, helvetica, sans-serif;
+  font-size: 11px;
+  color: #666666;
+}
+
+td {
+  font-family: Verdana, Geneva, Arial, helvetica, sans-serif;
+  font-size: 11px;
+  color: #666666;
+}
+
+th {
+  font-family: Verdana, Geneva, Arial, helvetica, sans-serif;
+  font-size: 11px;
+  color: #666666;
+}
+A:link {
+  text-decoration: none;
+  color: #990000;
+}
+A:visited {
+  text-decoration: none;
+  color: 990000;
+}
+A:hover {
+  text-decoration: none;
+  color: #ffcc66;
+}
+.highlightLink:link {
+  text-decoration: none;
+  color: #ffff00;
+}
+.highlightLink:visited {
+  color: #ffff00;
+}
+.highlightLink:hover {
+  color: #cc0000;
+}
+
+/****************** Styled By Pappu --------------------********/
+
+.container {
+  display: flex;
+  width: auto;
+  height: 80vh;
+  /* border: 1px solid red; */
+  justify-content: center;
+  align-items: center;
+  padding: 4rem 0rem;
+}
+
+.container > table {
+  border: 10px solid #999900;
+  justify-content: center;
+  align-items: center;
+  border-radius: 20px;
+}
+
+.para {
+  /* border: 2px solid red; */
+  font-size: 12px;
+  color: rgb(65, 63, 63);
+  font-weight: bold;
+}
+
+.functions__text {
+  font-weight: bold;
+  color: #243a5a;
+  font-size: 12px;
+}
+
+.login__form {
+  padding: 10px;
+  border: 1px solid blueviolet;
+  border-radius: 10px;
+  align-items: center;
+  color: black;
+  background-color: #2e2661;
+}
+
+.login__form strong {
+  color: white;
+  padding: 5px;
+  font-size: 14px;
+}
+
+.sub_heading {
+  font-size: 16px;
+  color: black;
+  font-weight: bold;
+  padding-top: 10px;
+}

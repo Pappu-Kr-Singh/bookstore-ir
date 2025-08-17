@@ -1,0 +1,134 @@
+.center{
+    border: 0px solid black;
+    padding: 3px;
+    text-align: left;
+    font-size: small;
+    position: relative;
+    left: 18%;
+    width: 83%;
+}
+
+.copyright{
+    color: black;
+    text-align: left;
+    border: 0px solid black;
+    padding: 10px;
+    font-size: small;
+    position: relative;
+    left: 18%;
+    width: 83%;
+}
+
+.error{
+    color: red;
+    font-size: large;
+}
+
+.errornote{
+    color: red;
+}
+
+.errormessage{
+    color: black;
+}
+
+.headerleft{
+    border: 1px black;    
+    color: black;
+    padding: 10px;
+    padding-left: 2px;
+    text-align: left;
+    position: relative;
+    font-size: small;
+    width: 70%;
+    background: #cccc66;
+}
+
+.headerright{
+    border: 1px  black;    
+    color: black;
+    padding: 10px;
+    padding-left: 2px;
+    text-align: left;
+    font-size: small;
+    position: relative;
+    left: 70%;
+    background: #cccc66;
+}
+
+.leftmargin{
+    border: 1px solid black;
+    background: #6699cc;
+    padding: 3px;
+    text-align: left;
+    font-size: small;
+    position: absolute;
+    width: 17%;
+    left: 3px;
+}
+
+.rsselectleft{
+    border: 1px solid black;
+    padding: 3px;
+    text-align: left;
+    font-size: small;
+    position: absolute;
+    width: 30%;
+    left: 3px;
+}
+
+.rsselectcenter{
+    border: 1px solid black;
+    padding: 3px;
+    text-align: left;
+    font-size: small;
+    position: relative;
+    left: 32%;
+    width: 65%;
+}
+
+.tableheading{
+    color: white;
+    background: black;
+    font-size: small;
+    font-weight: bold;
+	overflow: scroll;
+}
+
+.tablemaincell{
+    border: 0px solid black;
+    padding: 15px;
+    vertical-align: top;
+    top: 1px;
+}
+
+p{
+}
+
+table.collapsed {
+    border-collapse: collapse;
+    border: 5px solid 
+}
+
+table{
+    padding: 3px;
+    border-collapse: collapse;
+    border: 0px solid black;
+    font-size: small;
+    vertical-align: top;
+}
+
+tr{
+    border: 0px solid black;
+    color: gray;
+    
+}
+
+td{
+    border: 0px solid black;
+    padding-left: 4px;
+    padding-right: 4px;
+}
+
+
+

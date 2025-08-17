@@ -1,0 +1,39 @@
+body {
+  font-family: Verdana, Geneva, Arial, helvetica, sans-serif;
+  font-size: 11px;
+  color: #666666;
+}
+
+td {
+  font-family: Verdana, Geneva, Arial, helvetica, sans-serif;
+  font-size: 11px;
+  color: #666666;
+}
+
+th {
+  font-family: Verdana, Geneva, Arial, helvetica, sans-serif;
+  font-size: 11px;
+  color: #666666;
+}
+A:link {
+  text-decoration: none;
+  color: #990000;
+}
+A:visited {
+  text-decoration: none;
+  color: 990000;
+}
+A:hover {
+  text-decoration: none;
+  color: #ffcc66;
+}
+.highlightLink:link {
+  text-decoration: none;
+  color: #ffff00;
+}
+.highlightLink:visited {
+  color: #ffff00;
+}
+.highlightLink:hover {
+  color: #cc0000;
+}
